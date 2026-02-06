@@ -1,0 +1,145 @@
+
+.sidebar {
+  width: 260px;
+  height: 300vh;
+  /* Admin Panel ka exact dark blue background */
+  background-color: #283891; 
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 15px;
+  position: sticky;
+  top: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Logo Section Match */
+.logoWrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  margin-bottom: 30px;
+  cursor: pointer;
+}
+
+.circleLogo {
+  width: 70px;
+  height: 70px;
+  background: white;
+  border-radius: 50%;    
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  overflow: hidden;     
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+}
+
+.circleLogo img {
+  width: 100%;            
+  height: 100%;           
+  border-radius: 50%;      
+  object-fit: cover;       
+  object-position: center; 
+  display: block;
+}
+
+.logoText h2 {
+  color: white;
+  font-size: 20px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.logoText span {
+  font-size: 11px;
+  color: #a5b4fc; /* Light lavender-blue */
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* Menu Items - Exactly like Admin Image */
+.menuItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 4px;
+  transition: all 0.3s ease;
+  color: #e2e8f0; /* Off-white for non-active */
+}
+
+.menuItem:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Bright Blue Active State from Image 2 */
+.active {
+  background-color: #4c66fb !important; 
+  color: #ffffff !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.mainLink {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.arrow {
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+/* Submenu Styling */
+.subMenu {
+  list-style: none;
+  padding-left: 50px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+
+.show {
+  max-height: 200px;
+  margin-bottom: 10px;
+}
+
+.subMenu li {
+  padding: 10px 0;
+  font-size: 14px;
+  color: #cbd5e1;
+  cursor: pointer;
+}
+
+.subMenu li:hover {
+  color: white;
+}
+
+/* Logout Button matching the theme */
+.logoutBtn {
+  margin-top: auto;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.logoutBtn:hover {
+  background: #f87171; /* Soft red for logout hover */
+}

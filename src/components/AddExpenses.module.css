@@ -1,0 +1,56 @@
+.container {
+  margin: 40px auto;
+  background: linear-gradient(145deg, #ffffff, #fff1f1);
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(180, 40, 40, 0.18);
+  border-top: 5px solid #c0392b;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #c0392b;
+  font-weight: 700;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #f2c4c4;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: #c0392b;
+  box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.18);
+}
+
+.textarea {
+  min-height: 90px;
+  resize: none;
+}
+
+.button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #c0392b, #922b21);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  transition: 0.3s ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(192, 57, 43, 0.35);
+}

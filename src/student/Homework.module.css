@@ -1,0 +1,91 @@
+.container {
+  width: 100%;
+  padding: 10px;
+}
+
+.title {
+  font-weight: 800;
+  color: #111827;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #6B7280;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.divider {
+  width: 60px;
+  height: 4px;
+  background: #4318ff;
+  margin: 0 auto 30px;
+  border-radius: 10px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hwCard {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border-left: 6px solid #4318ff; /* Theme color highlight */
+  transition: transform 0.2s;
+}
+
+.hwCard:hover {
+  transform: scale(1.01);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.subject {
+  margin: 0;
+  font-size: 18px;
+  color: #4318ff;
+  font-weight: 700;
+}
+
+.dateBadge {
+  background: #F0F7FF;
+  color: #4318ff;
+  padding: 5px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.topicTitle {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: #1F2937;
+}
+
+.description {
+  color: #4B5563;
+  line-height: 1.6;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.footer {
+  border-top: 1px solid #F3F4F6;
+  padding-top: 12px;
+}
+
+.teacherName {
+  font-size: 13px;
+  color: #6B7280;
+}

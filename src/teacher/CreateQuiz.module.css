@@ -1,0 +1,154 @@
+.container {
+  padding: 10px;
+  animation: fadeIn 0.5s ease;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.titleArea h1 { color: #2d3748; font-size: 28px; margin: 0; }
+.titleArea p { color: #718096; margin: 5px 0 0; }
+
+.timerBadge {
+  background: white;
+  padding: 10px 20px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.timerInput {
+  width: 40px;
+  border: none;
+  background: #fff5f5;
+  color: #e74c3c;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.questionCard {
+  background: white;
+  border-radius: 24px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+  transition: transform 0.3s ease;
+  border: 1px solid #edf2f7;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.qNumber {
+  background: #4318ff;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.mainInput {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #f4f7fe;
+  border-radius: 15px;
+  font-size: 18px;
+  margin-bottom: 20px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.mainInput:focus { border-color: #4318ff; }
+
+.optionsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.optionInputGroup {
+  display: flex;
+  align-items: center;
+  background: #f8f9fe;
+  border-radius: 12px;
+  padding: 5px 15px;
+}
+
+.optionInputGroup input {
+  border: none;
+  background: transparent;
+  padding: 12px;
+  width: 100%;
+  outline: none;
+}
+
+.label { font-weight: bold; color: #4318ff; }
+
+.cardFooter {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #f4f7fe;
+}
+
+.correctSelect {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #27ae60;
+}
+
+.correctSelect select {
+  border: none;
+  background: #eefdf5;
+  padding: 8px 15px;
+  border-radius: 10px;
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.addBtn {
+  flex: 1;
+  background: white;
+  color: #4318ff;
+  border: 2px dashed #4318ff;
+  padding: 15px;
+  border-radius: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.publishBtn {
+  flex: 1;
+  background: #4318ff;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(67, 24, 255, 0.2);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

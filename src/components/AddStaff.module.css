@@ -1,0 +1,152 @@
+.container {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 24px;
+  color: #000;
+  margin-bottom: 8px;
+}
+
+.divider {
+  width: 120px;
+  height: 3px;
+  background: #000;
+  margin: 0 auto 30px auto;
+  border-radius: 2px;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 6px;
+}
+
+.field input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #000; 
+  font-size: 14px;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: #0b0c0c;
+  box-shadow: 0 0 0 3px rgba(10, 47, 181, 0.15);
+}
+
+/* Cards */
+.card {
+  background: #fbfbfc;
+  padding: 18px;
+  border-radius: 24px;
+  border: 1.5px solid #0c0c0c;
+}
+
+.cardTitle {
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 14px;
+}
+
+/* Centered checkboxes */
+.centerRow {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Centered checkboxes */
+.centerRow {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  color: #000;
+}
+
+.checkbox input {
+  display: none;
+}
+
+.checkbox span {
+  width: 18px;
+  height: 18px;
+  border-radius: 6px;
+  border: 2px solid #000; /* black border */
+  background: #fff;        /* white background */
+  position: relative;
+  display: inline-block;
+}
+
+.checkbox input:checked + span {
+  background: #000;       /* black fill when checked */
+  border-color: #000;
+}
+
+.checkbox input:checked + span::after {
+  content: "✓";
+  position: absolute;
+  color: #fff;            /* tick white for contrast */
+  font-size: 13px;
+  top: -2px;
+  left: 4px;
+}
+
+
+.file {
+  border: none;
+  padding: 0;
+}
+
+/* Button */
+.button {
+  margin-top: 10px;
+  padding: 14px;
+  background: linear-gradient(135deg, #0a2fb5, #06218a);
+  color: white;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.button:hover {
+  box-shadow: 0 12px 30px rgba(10, 47, 181, 0.4);
+  transform: translateY(-2px);
+}

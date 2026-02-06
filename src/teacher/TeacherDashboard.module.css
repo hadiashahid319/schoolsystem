@@ -1,0 +1,293 @@
+.appContainer {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: #f8fafc; /* Light grayish-blue background */
+  font-family: 'Inter', sans-serif;
+  color: #1e293b;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background-color: #ffffff;
+  border-right: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.sidebarHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.logoBox {
+  background-color: #4f46e5;
+  color: white;
+  padding: 8px;
+  border-radius: 8px;
+  display: flex;
+}
+
+.navigation {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.navigation a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  text-decoration: none;
+  color: #64748b;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.navigation a:hover {
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+.navActive {
+  background-color: #eff6ff !important;
+  color: #2563eb !important;
+}
+
+.logoutBtn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #fff1f2;
+  color: #e11d48;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Main Content Area */
+.mainArea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.topBar {
+  background-color: #ffffff;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.searchBar {
+  background-color: #f1f5f9;
+  padding: 8px 16px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #94a3b8;
+  width: 300px;
+}
+
+.searchBar input { border: none; background: transparent; outline: none; width: 100%; }
+
+.userActions { display: flex; align-items: center; gap: 24px; }
+
+.profileStrip { display: flex; align-items: center; gap: 12px; }
+.profileText { text-align: right; display: flex; flex-direction: column; font-size: 13px; }
+.userIcon { font-size: 32px; color: #cbd5e1; }
+
+/* Dashboard Content */
+.pageContent { padding: 32px; }
+
+.welcomeBanner { margin-bottom: 32px; }
+.welcomeBanner h2 { font-size: 24px; margin-bottom: 4px; }
+.welcomeBanner p { color: #64748b; }
+/* Card Container */
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(280px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+/* Base Card Style */
+.dataCard {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 20px;
+  border: 1px solid #f1f5f9;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.dataCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  border-color: #e2e8f0;
+}
+
+/* Card Icons with soft backgrounds */
+.cardIcon {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.cardBlue .cardIcon { background: #eff6ff; color: #2563eb; }
+.cardOrange .cardIcon { background: #fff7ed; color: #ea580c; }
+.cardGreen .cardIcon { background: #f0fdf4; color: #16a34a; }
+
+.cardInfo span {
+  font-size: 14px;
+  font-weight: 600;
+  color: #64748b;
+  display: block;
+}
+
+.cardInfo h3 {
+  font-size: 32px;
+  margin: 4px 0;
+  color: #1e293b;
+  font-weight: 800;
+}
+
+.trendUp { font-size: 12px; color: #16a34a; font-weight: 600; margin: 0; }
+.trendNeutral { font-size: 12px; color: #94a3b8; font-weight: 600; margin: 0; }
+/* Activity Main Box */
+.activityBox {
+  background: #ffffff;
+  border-radius: 24px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  overflow: hidden;
+  width: 100%;
+}
+
+.activityHeader {
+  padding: 24px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.activityHeader h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+/* List Items */
+.activityList {
+  display: flex;
+  flex-direction: column;
+}
+
+.logItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px 30px;
+  border-bottom: 1px solid #f8fafc;
+  transition: background 0.2s ease;
+}
+
+.logItem:last-child {
+  border-bottom: none;
+}
+
+.logItem:hover {
+  background: #f8fbff;
+}
+
+/* Icon Circles */
+.iconCircle {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.bgPurple { background: #f5f3ff; color: #7c3aed; }
+.bgGreen { background: #ecfdf5; color: #10b981; }
+.bgOrange { background: #fff7ed; color: #f97316; }
+
+/* Content Layout */
+.logContent {
+  flex: 1;
+}
+
+.logMain {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.logMain p {
+  margin: 0;
+  font-size: 15px;
+  color: #334155;
+  font-weight: 500;
+}
+
+.logMain p strong {
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+.timeBadge {
+  font-size: 12px;
+  color: #94a3b8;
+  background: #f1f5f9;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.logDesc {
+  margin: 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.textBtn {
+  background: none;
+  border: none;
+  color: #4f46e5;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+.textBtn:hover {
+  text-decoration: underline;
+}
